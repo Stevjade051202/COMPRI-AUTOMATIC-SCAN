@@ -13,7 +13,7 @@ app.use(cors());
 app.use(express.json());
 
 // Initialize Gemini AI
-const genAI = new GoogleGenerativeAI('AIzaSyBAPh43LdTOW4bJJCBuzrilUntiMGdNojk');
+const genAI = new GoogleGenerativeAI('AIzaSyBtxvjAA9TayMxObiA6rI6TlO3KeEXUja4');
 
 // System instructions for the AI assistant
 const SYSTEM_INSTRUCTIONS = {
